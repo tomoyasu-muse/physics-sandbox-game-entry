@@ -1,7 +1,8 @@
 # Tumbleworks — Gravity Yard
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
-[![repo](https://img.shields.io/badge/repo-tomoyasu--muse%2Fphysics--sandbox--game--entry-green)](https://github.com/tomoyasu-muse/physics-sandbox-game-entry)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/tomoyasu-muse/physics-sandbox-game-entry/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/tomoyasu-muse/physics-sandbox-game-entry/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 An original physics sandbox game built for the [make.fun best physics sandbox game bounty](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300). Static files only, no build step, no network requests, no libraries — the physics engine is written from scratch for this game.
 
